@@ -38,7 +38,7 @@ Phase 3 (CLASSIFY) is conversational and is never run by this agent.
 
 ### 1. Search Gmail for newsletters
 
-Use `gmail_search_messages` with query: `label:Content is:unread`
+Use `gmail_search_messages` with query: `label:Content`
 
 If no results, output "No new newsletters found." and stop.
 
